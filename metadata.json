@@ -1,0 +1,8 @@
+{
+  "name": "Arun Cyber Triage",
+  "description": "Digital Forensic Incident Response (DFIR) triage workbench with read-only evidence preservation, SHA-256 integrity verification, explainable scoring, advisory Isolation Forest ML, timeline correlation, and PDF/JSON/CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

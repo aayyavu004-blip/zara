@@ -1,0 +1,50 @@
+[
+  {
+    "ioc_id": "DEMO-IOC-001",
+    "indicator_type": "ip",
+    "value": "185.220.101.45",
+    "source": "ACT Synthetic Threat Feed (Demo Only)",
+    "confidence": "High",
+    "description": "Synthetic external C2 & brute-force source IP used for hackathon DFIR validation."
+  },
+  {
+    "ioc_id": "DEMO-IOC-002",
+    "indicator_type": "domain",
+    "value": "update-sync.bad-actor-demo.test",
+    "source": "ACT Synthetic Threat Feed (Demo Only)",
+    "confidence": "High",
+    "description": "Synthetic beacon domain (.test RFC 2606 reserved TLD) for C2 detection testing."
+  },
+  {
+    "ioc_id": "DEMO-IOC-003",
+    "indicator_type": "filename",
+    "value": "svchost_update.exe",
+    "source": "ACT Synthetic Threat Feed (Demo Only)",
+    "confidence": "High",
+    "description": "Synthetic masquerading payload binary name mimicking Windows svchost.exe."
+  },
+  {
+    "ioc_id": "DEMO-IOC-004",
+    "indicator_type": "hash",
+    "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "ACT Synthetic Threat Feed (Demo Only)",
+    "confidence": "Medium",
+    "description": "Synthetic reference SHA-256 indicator hash for hash-matching verification."
+  },
+  {
+    "ioc_id": "DEMO-IOC-005",
+    "indicator_type": "ip",
+    "value": "198.51.100.77",
+    "source": "ACT Synthetic Threat Feed (Demo Only)",
+    "confidence": "Medium",
+    "description": "RFC 5737 TEST-NET-2 synthetic staging relay IP address."
+  },
+  {
+    "ioc_id": "DEMO-IOC-006",
+    "indicator_type": "domain",
+    "value": "exfil-stage.synthetic-demo.invalid",
+    "source": "ACT Synthetic Threat Feed (Demo Only)",
+    "confidence": "High",
+    "description": "Synthetic exfiltration domain (.invalid RFC 2606 reserved TLD)."
+  }
+]
